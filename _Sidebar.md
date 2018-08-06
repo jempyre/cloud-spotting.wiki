@@ -1,6 +1,6 @@
 [Home][home]
 ---
-[Quick Start][1]
+[[Quick Start]]
 ---
 [[About]]
 ---
